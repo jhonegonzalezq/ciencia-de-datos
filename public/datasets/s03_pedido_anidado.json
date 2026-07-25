@@ -1,0 +1,10 @@
+{
+  "id_pedido": "P-1042",
+  "cliente": "C-08",
+  "fecha": "2026-07-21",
+  "lineas": [
+    {"sku": "A10", "cantidad": 4, "precio": 18000},
+    {"sku": "B04", "cantidad": 2, "precio": 25000},
+    {"sku": "C12", "cantidad": 1, "precio": 41000}
+  ]
+}

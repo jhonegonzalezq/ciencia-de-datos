@@ -1,0 +1,12 @@
+{
+  "nombre": "ordenes_sedes",
+  "version": "1.0",
+  "llave": ["id_orden", "fecha"],
+  "columnas": {
+    "id_orden": {"tipo": "texto", "nulo": false},
+    "fecha": {"tipo": "fecha", "nulo": false},
+    "sede": {"tipo": "categoria", "dominio": ["Norte", "Centro", "Sur"]},
+    "valor": {"tipo": "decimal", "minimo": 0}
+  },
+  "alias_permitidos": {"monto_total": "valor"}
+}

@@ -1,0 +1,7 @@
+sku,demanda_diaria,plazo_dias,stock_seguridad,inventario,criticidad
+A10,25,6,40,180,alta
+B04,12,4,20,90,media
+C12,8,10,35,100,alta
+D07,30,3,0,90,baja
+E03,15,,25,60,media
+F11,-2,5,15,50,baja

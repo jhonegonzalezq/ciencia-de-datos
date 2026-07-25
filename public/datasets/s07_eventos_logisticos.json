@@ -1,0 +1,36 @@
+{
+  "ordenes": [
+    {
+      "id_orden": "O-101",
+      "transportador": "Andino",
+      "valor_orden": 180000,
+      "origen": {"ciudad": "Villavicencio", "bodega": "B-1"},
+      "eventos": [
+        {"fecha": "2026-07-20T08:00:00-05:00", "tipo": "despacho"},
+        {"fecha": "2026-07-20T10:25:00-05:00", "tipo": "en_ruta"},
+        {"fecha": "2026-07-20T13:40:00-05:00", "tipo": "entrega"}
+      ]
+    },
+    {
+      "id_orden": "O-102",
+      "transportador": "Llanero",
+      "valor_orden": 245000,
+      "origen": {"ciudad": "Acacias", "bodega": "B-2"},
+      "eventos": [
+        {"fecha": "2026-07-20T07:40:00-05:00", "tipo": "despacho"},
+        {"fecha": "2026-07-20T11:15:00-05:00", "tipo": "novedad", "detalle": "cierre vial"},
+        {"fecha": "2026-07-20T16:10:00-05:00", "tipo": "entrega"}
+      ]
+    },
+    {
+      "id_orden": "O-103",
+      "transportador": "Andino",
+      "valor_orden": 132000,
+      "origen": {"ciudad": "Villavicencio", "bodega": "B-1"},
+      "eventos": [
+        {"fecha": "2026-07-21T09:00:00-05:00", "tipo": "despacho"},
+        {"fecha": "2026-07-21T14:20:00-05:00", "tipo": "entrega"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+control,estado,peso,hallazgo
+Datos originales separados,cumple,20,Existe data/raw
+Rutas relativas,no_cumple,20,Script contiene C:/Users/Analista
+Dependencias bloqueadas,no_cumple,20,No existe archivo de versiones
+Ejecución limpia,parcial,20,Notebook depende de orden manual
+Bitácora de parámetros,no_cumple,20,No registra fecha de corte

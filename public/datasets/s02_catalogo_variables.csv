@@ -1,0 +1,6 @@
+codigo_orden,fecha_evento,severidad,cantidad,latitud,longitud
+00124,2026-07-20T08:30:00,baja,12,4.142,-73.626
+00125,2026-07-20T09:10:00,media,18,4.151,-73.638
+00126,fecha_invalida,alta,7,4.130,73.621
+00127,2026-07-21T11:45:00,media,SIN_DATO,4.165,-73.612
+00128,2026-07-21T13:20:00,baja,25,95.000,-73.600

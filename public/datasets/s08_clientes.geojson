@@ -1,0 +1,11 @@
+{
+  "type": "FeatureCollection",
+  "name": "clientes",
+  "features": [
+    {"type":"Feature","properties":{"id":"C01","demanda":20,"prioridad":"alta"},"geometry":{"type":"Point","coordinates":[-73.66,4.14]}},
+    {"type":"Feature","properties":{"id":"C02","demanda":35,"prioridad":"media"},"geometry":{"type":"Point","coordinates":[-73.64,4.16]}},
+    {"type":"Feature","properties":{"id":"C03","demanda":18,"prioridad":"baja"},"geometry":{"type":"Point","coordinates":[-73.60,4.13]}},
+    {"type":"Feature","properties":{"id":"C04","demanda":42,"prioridad":"alta"},"geometry":{"type":"Point","coordinates":[-73.57,4.17]}},
+    {"type":"Feature","properties":{"id":"C05","demanda":26,"prioridad":"media"},"geometry":{"type":"Point","coordinates":[-73.71,4.15]}}
+  ]
+}

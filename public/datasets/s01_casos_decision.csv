@@ -1,0 +1,9 @@
+area,situacion,decision,unidad_analisis,horizonte,indicador
+Logística,Entregas tardías,Priorizar órdenes,Orden de despacho,48 horas,Porcentaje tardío
+Producción,Tiempo de ciclo variable,Asignar capacidad,Lote terminado,8 semanas,Tiempo ciclo P75
+Calidad,Defectos de proveedor,Definir inspección,Lote recibido,Trimestre,Defectos escapados
+Abastecimiento,Quiebres de inventario,Emitir compra,SKU-bodega,14 días,Nivel de servicio
+Ventas,Pérdida de clientes,Priorizar retención,Cliente-fecha corte,120 días,Tasa de recompra
+Mantenimiento,Fallas imprevistas,Programar intervención,Activo-día,30 días,Horas de paro
+Finanzas,Sobrecosto de órdenes,Revisar desviación,Orden de trabajo,Mes,Variación de costo
+Servicios,Espera elevada,Asignar personal,Solicitud,Turno,Tiempo de espera P90
